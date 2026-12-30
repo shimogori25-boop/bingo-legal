@@ -1,0 +1,18 @@
+/* Shared by all pages; no fonts, scripts, or external dependencies. */
+:root { color-scheme: light dark; --bg: #fbf8f1; --ink: #26221d; --muted: #625a50; --line: #ddd5c4; --link: #8f221c; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif; line-height: 1.85; overflow-wrap: anywhere; }
+header, main, footer { width: min(100% - 2rem, 46rem); margin-inline: auto; }
+header { border-bottom: 1px solid var(--line); padding-block: 1.25rem; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+a { color: var(--link); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+main { padding-block: 2rem 3rem; }
+h1 { font-family: "Hiragino Mincho ProN", serif; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.4; margin-top: 0; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+p { margin-block: 1rem; }
+.lead { font-size: 1.2rem; }
+.date, footer { color: var(--muted); font-size: .9rem; }
+footer { padding-block: 1rem 2rem; border-top: 1px solid var(--line); }
+li { margin-block: .5rem; }
+@media (prefers-color-scheme: dark) { :root { --bg: #23201c; --ink: #ece6da; --muted: #c0b7a9; --line: #514a41; --link: #ffaaa1; } }
